@@ -9,7 +9,7 @@ Machine learning project focused on identifying fraudulent transactions.
 
 **Tools:** Python, Pandas, Scikit-learn
 
-Dissertation - Angel Echaide
+[Dissertation - Angel Echaide](https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/Dissertation%20-%20Angel%20Echaide)
 
 ### 2. Passenger Demand Forecasting
 Predictive analysis of passenger demand using historical transportation data.
