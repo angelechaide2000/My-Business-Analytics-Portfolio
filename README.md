@@ -19,7 +19,7 @@ The final objective was to develop a model capable of distinguishing between leg
 
 **Tools:** Python, Pandas, Scikit-learn
 
-https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/blob/main/Dissertation%20-%20Angel%20Echaide/Dissertation_-_Angel_Echaide_24348753.pdf
+[https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/blob/main/Dissertation%20-%20Angel%20Echaide/Dissertation_-_Angel_Echaide_24348753.pdf](https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/1.%20Credit%20Card%20Fraud%20Detection)
 
 ### 2. Passenger Demand Forecasting
 Predictive analysis of passenger demand using historical transportation data.
