@@ -11,7 +11,7 @@ During my studies and professional experience, I have worked on projects involvi
 ### 1. Credit Card Fraud Detection
 In a world where credit cards have become part of everyday life and trillions of dollars are moved digitally, criminals no longer need to steal physical money. Accessing someone's card details online can be enough to commit fraud.
 
-This was my final dissertation as part of my Master's in Business Analytics at Trinity College Dublin.
+This was my final dissertation as part of my Master's in Business Analytics.
 
 The goal of this project was to understand how online card fraud happens and how it can be detected using data analytics. Using a large dataset of real payment transactions, I analysed the characteristics of genuine and fraudulent transactions and looked for patterns and behaviours that could help identify suspicious payments.
 
@@ -21,8 +21,9 @@ The final objective was to develop a model capable of distinguishing between leg
 
 [https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/blob/main/Dissertation%20-%20Angel%20Echaide/Dissertation_-_Angel_Echaide_24348753.pdf](https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/1.%20Credit%20Card%20Fraud%20Detection)
 
-### 2. Passenger Demand Forecasting
-Predictive analysis of passenger demand using historical transportation data.
+### 2. The Seller Experience: Uncovering Retention Trends on the Olist Platform
+
+In this group project the main objective was to analyze 
 
 **Tools:** R, RStudio
 
