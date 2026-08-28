@@ -1,6 +1,10 @@
 # My Business Analytics Portfolio
 
-Hi, I'm Ángel. I have a background in Business Administration and Business Analytics, and I created this portfolio to showcase some of the projects I have worked on throughout my studies and professional experience.
+Hola! My name is Angel and I am from Spain. I am a young professional with a Bachelor’s degree in Business Administration and Management and a Master’s degree in Business Analytics from Trinity College Dublin.
+
+I created this portfolio to showcase some of the projects I have worked on throughout my studies and professional experience, and to demonstrate how I use data to understand problems, identify patterns, and make better  decisions.
+
+During my studies and professional experience, I have worked on projects involving data analysis, forecasting, pricing, business intelligence, data visualisation, and predictive modelling. These projects have allowed me to develop both my technical skills and my understanding of how data can be applied to real situations.
 
 ## Projects
 
