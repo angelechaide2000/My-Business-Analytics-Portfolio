@@ -9,7 +9,13 @@ During my studies and professional experience, I have worked on projects involvi
 ## Projects
 
 ### 1. Credit Card Fraud Detection
-Machine learning project focused on identifying fraudulent transactions.
+In a world where credit cards have become part of everyday life and trillions of dollars are moved digitally, criminals no longer need to steal physical money. Accessing someone's card details online can be enough to commit fraud.
+
+This was my final dissertation as part of my Master's in Business Analytics at Trinity College Dublin.
+
+The goal of this project was to understand how online card fraud happens and how it can be detected using data analytics. Using a large dataset of real payment transactions, I analysed the characteristics of genuine and fraudulent transactions and looked for patterns and behaviours that could help identify suspicious payments.
+
+The final objective was to develop a model capable of distinguishing between legitimate and potentially fraudulent transactions, while also understanding which factors were most relevant in identifying fraud.
 
 **Tools:** Python, Pandas, Scikit-learn
 
