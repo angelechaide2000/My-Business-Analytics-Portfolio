@@ -48,6 +48,6 @@ More specifically, we looked at the relationship between weather patterns and di
 
 The main objective of the project is to better understand how these weather conditions can influence the natural flowering and fruiting process. By analysing these relationships, we aim to provide Fyffes with useful insights that could help them better plan and manage forced fruiting, while reducing potential production losses in their pineapple farms.
 
-**Tools:** Advanced Excel, Power BI
+**Tools:** Advanced Excel, Power BI, Canva Pro
 
-[View project →]
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/4.Optimizing%20Pineapple%20Farming)
