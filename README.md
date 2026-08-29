@@ -72,4 +72,5 @@ The project also explored how data could help Nike better understand its custome
 
 **Tools:** Infographics, Canva Pro, Miro
 
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/5.%20Developing%20a%20Data%20Strategy%20for%20Nike)
  
