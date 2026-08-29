@@ -70,6 +70,6 @@ We focused on three main objectives: increasing customer loyalty, expanding Nike
 
 The project also explored how data could help Nike better understand its customers, identify the best locations for new stores and reduce the environmental impact of its supply chain. Overall, the aim was to show how a well-designed data strategy can help Nike improve efficiency, create better customer experiences and support its future growth.
 
-**Tools:** Inphograpics, Canva Pro
+**Tools:** Infographics, Canva Pro, Miro
 
  
