@@ -33,8 +33,15 @@ The main objective of this project is to understand why some sellers become less
 
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/2.%20The%20Seller%20Experience)
 
-### 3. Pricing Analysis
-Analysis of competitor pricing and pricing patterns to support commercial decisions.
+### 3. Application of Data Analytics at the San Sebastián Tramway Company
+
+During my Bachelor’s degree, I worked part-time for the company responsible for urban public transport in San Sebastián, Dbus, where I worked as an assistant in the Operations Department. My role involved supporting the daily coordination of the city’s public transport and helping with different operational tasks.
+
+Managing staff was one of the main challenges for the Operations Department, mainly because of the large number of drivers and the need to constantly adapt the workforce to changes in passenger demand. The company has both permanent and temporary staff, and the number of employees needed each day can change for different reasons, such as holidays, sick leave or changes in demand.
+
+As part of my final Bachelor’s thesis, I carried out a data analytics project for Dbus. The project focused on analysing occupational incidents involving drivers and understanding how these incidents changed throughout the year. The main objective was to use descriptive statistics and data visualisation to identify possible seasonal patterns in these incidents. Based on the results, I also developed a model that could help Dbus predict when these types of incidents were more likely to occur.
+
+This project gave me the opportunity to apply the data analytics knowledge I had developed during my degree to a real business situation and provide Dbus with insights that could be useful for its daily operations.
 
 **Tools:** Advanced Excel, R Studio
 
