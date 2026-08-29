@@ -36,7 +36,7 @@ The main objective of this project is to understand why some sellers become less
 ### 3. Pricing Analysis
 Analysis of competitor pricing and pricing patterns to support commercial decisions.
 
-**Tools:** Excel, Power BI
+**Tools:** Advanced Excel, R Studio
 
 [View project →]
 
