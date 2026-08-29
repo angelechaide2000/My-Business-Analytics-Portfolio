@@ -43,9 +43,11 @@ As part of my final Bachelor’s thesis, I carried out a data analytics project 
 
 This project gave me the opportunity to apply the data analytics knowledge I had developed during my degree to a real business situation and provide Dbus with insights that could be useful for its daily operations.
 
+Note: This project was completed and presented in Spanish.
+
 **Tools:** Advanced Excel, R Studio
 
-[View project →]
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/3.%20Application%20of%20Data%20Analytics%20at%20the%20San%20Sebasti%C3%A1n%20Tramway%20Company)
 
 ### 4. Optimizing Pineapple Farming: Predicting and Preventing Crop Risks for Fyffes
 
