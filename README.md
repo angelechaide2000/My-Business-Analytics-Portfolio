@@ -33,7 +33,7 @@ The main objective of this project is to understand why some sellers become less
 
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/2.%20The%20Seller%20Experience)
 
-### 3. Application of Data Analytics at the San Sebastián Tramway Company
+### 3. Application of Data Analytics to San Sebastián’s Urban Transport System
 
 During my Bachelor’s degree, I worked part-time for the company responsible for urban public transport in San Sebastián, Dbus, where I worked as an assistant in the Operations Department. My role involved supporting the daily coordination of the city’s public transport and helping with different operational tasks.
 
