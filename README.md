@@ -40,9 +40,14 @@ Analysis of competitor pricing and pricing patterns to support commercial decisi
 
 [View project →]
 
-### 4. SQL Business Analysis
-Analysis of business data using SQL to answer practical business questions.
+### 4. Optimizing Pineapple Farming: Predicting and Preventing Crop Risks for Fyffes
 
-**Tools:** SQL, MySQL
+In this group project, we worked with Fyffes, a company involved in the production and distribution of fresh fruit, including pineapples. As part of the project, we analysed data from their pineapple farms in Costa Rica, with the aim of understanding how weather conditions can affect agricultural outcomes.
+
+More specifically, we looked at the relationship between weather patterns and different factors that can affect pineapple production, such as flowering, diseases and insect outbreaks. We focused particularly on changes in temperature and radiation levels over time.
+
+The main objective of the project is to better understand how these weather conditions can influence the natural flowering and fruiting process. By analysing these relationships, we aim to provide Fyffes with useful insights that could help them better plan and manage forced fruiting, while reducing potential production losses in their pineapple farms.
+
+**Tools:** Advanced Excel, Power BI
 
 [View project →]
