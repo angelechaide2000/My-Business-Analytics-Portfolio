@@ -57,6 +57,19 @@ More specifically, we looked at the relationship between weather patterns and di
 
 The main objective of the project is to better understand how these weather conditions can influence the natural flowering and fruiting process. By analysing these relationships, we aim to provide Fyffes with useful insights that could help them better plan and manage forced fruiting, while reducing potential production losses in their pineapple farms.
 
-**Tools:** Advanced Excel, Power BI, Canva Pro
+**Tools:** Power BI, Canva Pro, Advanced Excel
 
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/4.Optimizing%20Pineapple%20Farming)
+
+
+### 5. Developing a Data Strategy for Nike
+
+This last group project was the most strategic of all, as it was less focused on data manipulation and more on understanding how data can support decisions. In this project, we developed a data strategy for Nike, one of the world’s leading sportswear companies. The project focuses on how Nike could use data more effectively to support its long-term business goals and make better decisions.
+
+We focused on three main objectives: increasing customer loyalty, expanding Nike’s retail presence and improving the sustainability of its supply chain. For each of these areas, we looked at what type of data could be useful, how different data sources could be connected and how the information could be used to support the business.
+
+The project also explored how data could help Nike better understand its customers, identify the best locations for new stores and reduce the environmental impact of its supply chain. Overall, the aim was to show how a well-designed data strategy can help Nike improve efficiency, create better customer experiences and support its future growth.
+
+**Tools:** Inphograpics, Canva Pro
+
+ 
