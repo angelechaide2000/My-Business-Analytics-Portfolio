@@ -23,11 +23,15 @@ The final objective was to develop a model capable of distinguishing between leg
 
 ### 2. The Seller Experience: Uncovering Retention Trends on the Olist Platform
 
-In this group project the main objective was to analyze 
+In this group project, we delve into the topic of e-commerce and seller retention. In today’s connected and competitive world, e-commerce platforms have become an important part of how businesses sell their products and reach customers.
 
-**Tools:** R, RStudio
+In this particular case, we analyse seller disengagement on Olist, an e-commerce platform in Brazil. Olist allows different businesses and sellers to sell their products online and connect with customers across the country. Olist acts as a marketplace where customers can find and buy products from different sellers.
 
-[View project →]
+The main objective of this project is to understand why some sellers become less engaged or eventually stop selling on the platform. To explore this, we analyse different factors such as seller reviews, types of products, pricing and geographical location. By looking at these factors, we aim to identify the main reasons behind seller disengagement and provide insights that could help Olist improve seller retention.
+
+**Tools:** Tableau, Canva, Prezi
+
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/2.%20The%20Seller%20Experience)
 
 ### 3. Pricing Analysis
 Analysis of competitor pricing and pricing patterns to support commercial decisions.
