@@ -4,7 +4,7 @@ Hola! My name is Angel and I am from Spain. I am a young professional with a Bac
 
 I created this portfolio to showcase some of the projects I have worked on, both individually and as part of a group, throughout my studies and professional experience, to demonstrate how I use data to understand problems, identify patterns, and make better  decisions.
 
-During my studies and professional experience, I have worked on projects involving data analysis, forecasting, data visualisation, and predictive modelling. These projects have allowed me to develop both my technical skills and my understanding of how data can be applied to real situations.
+During my studies and professional experience, I have worked on projects involving data analysis, forecasting, data visualisation, and predictive modelling. These projects have allowed me to develop both my analytical skills and my ability to communicate complex information through data visualisation, dashboards, infographics and clear visual presentations.
 
 ## Projects
 
