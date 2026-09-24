@@ -33,7 +33,7 @@ The main objective of this project is to understand why some sellers become less
 
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/2.%20The%20Seller%20Experience)
 
-### 5. Developing a Data Strategy for Nike
+### 3. Developing a Data Strategy for Nike
 
 This group project was the most strategic of all, as it was less focused on data manipulation and more on understanding how data can support decisions. In this project, we developed a data strategy for Nike, one of the world’s leading sportswear companies. The project focuses on how Nike could use data more effectively to support its long-term business goals and make better decisions.
 
