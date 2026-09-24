@@ -33,21 +33,17 @@ The main objective of this project is to understand why some sellers become less
 
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/2.%20The%20Seller%20Experience)
 
-### 3. Application of Data Analytics to San Sebastián’s Urban Transport System
+### 5. Developing a Data Strategy for Nike
 
-During my Bachelor’s degree, I worked part-time for the company responsible for urban public transport in San Sebastián, Dbus, where I worked as an assistant in the Operations Department. My role involved supporting the daily coordination of the city’s public transport and helping with different operational tasks.
+This group project was the most strategic of all, as it was less focused on data manipulation and more on understanding how data can support decisions. In this project, we developed a data strategy for Nike, one of the world’s leading sportswear companies. The project focuses on how Nike could use data more effectively to support its long-term business goals and make better decisions.
 
-Managing staff was one of the main challenges for the Operations Department, mainly because of the large number of drivers and the need to constantly adapt the workforce to changes in passenger demand. The company has both permanent and temporary staff, and the number of employees needed each day can change for different reasons, such as holidays, sick leave or changes in demand.
+We focused on three main objectives: increasing customer loyalty, expanding Nike’s retail presence and improving the sustainability of its supply chain. For each of these areas, we looked at what type of data could be useful, how different data sources could be connected and how the information could be used to support the business.
 
-As part of my final Bachelor’s thesis, I carried out a data analytics project for Dbus. The project focused on analysing occupational incidents involving drivers and understanding how these incidents changed throughout the year. The main objective was to use descriptive statistics and data visualisation to identify possible seasonal patterns in these incidents. Based on the results, I also developed a model that could help Dbus predict when these types of incidents were more likely to occur.
+The project also explored how data could help Nike better understand its customers, identify the best locations for new stores and reduce the environmental impact of its supply chain. Overall, the aim was to show how a well-designed data strategy can help Nike improve efficiency, create better customer experiences and support its future growth.
 
-This project gave me the opportunity to apply the data analytics knowledge I had developed during my degree to a real business situation and provide Dbus with insights that could be useful for its daily operations.
+**Tools:** Infographics, Canva Pro, Miro
 
-Note: This project was completed and presented in Spanish.
-
-**Tools:** Advanced Excel, R Studio
-
-(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/3.%20Application%20of%20Data%20Analytics%20at%20the%20San%20Sebasti%C3%A1n%20Tramway%20Company)
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/5.%20Developing%20a%20Data%20Strategy%20for%20Nike)
 
 ### 4. Optimizing Pineapple Farming: Predicting and Preventing Crop Risks for Fyffes
 
@@ -62,15 +58,19 @@ The main objective of the project is to better understand how these weather cond
 (https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/4.Optimizing%20Pineapple%20Farming)
 
 
-### 5. Developing a Data Strategy for Nike
+### 5. Application of Data Analytics to San Sebastián’s Urban Transport System
 
-This last group project was the most strategic of all, as it was less focused on data manipulation and more on understanding how data can support decisions. In this project, we developed a data strategy for Nike, one of the world’s leading sportswear companies. The project focuses on how Nike could use data more effectively to support its long-term business goals and make better decisions.
+During my Bachelor’s degree, I worked part-time for the company responsible for urban public transport in San Sebastián, Dbus, where I worked as an assistant in the Operations Department. My role involved supporting the daily coordination of the city’s public transport and helping with different operational tasks.
 
-We focused on three main objectives: increasing customer loyalty, expanding Nike’s retail presence and improving the sustainability of its supply chain. For each of these areas, we looked at what type of data could be useful, how different data sources could be connected and how the information could be used to support the business.
+Managing staff was one of the main challenges for the Operations Department, mainly because of the large number of drivers and the need to constantly adapt the workforce to changes in passenger demand. The company has both permanent and temporary staff, and the number of employees needed each day can change for different reasons, such as holidays, sick leave or changes in demand.
 
-The project also explored how data could help Nike better understand its customers, identify the best locations for new stores and reduce the environmental impact of its supply chain. Overall, the aim was to show how a well-designed data strategy can help Nike improve efficiency, create better customer experiences and support its future growth.
+As part of my final Bachelor’s thesis, I carried out a data analytics project for Dbus. The project focused on analysing occupational incidents involving drivers and understanding how these incidents changed throughout the year. The main objective was to use descriptive statistics and data visualisation to identify possible seasonal patterns in these incidents. Based on the results, I also developed a model that could help Dbus predict when these types of incidents were more likely to occur.
 
-**Tools:** Infographics, Canva Pro, Miro
+This project gave me the opportunity to apply the data analytics knowledge I had developed during my degree to a real business situation and provide Dbus with insights that could be useful for its daily operations.
 
-(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/5.%20Developing%20a%20Data%20Strategy%20for%20Nike)
+Note: This project was completed and presented in Spanish.
+
+**Tools:** Advanced Excel, R Studio
+
+(https://github.com/angelechaide2000/My-Business-Analytics-Portfolio/tree/main/3.%20Application%20of%20Data%20Analytics%20at%20the%20San%20Sebasti%C3%A1n%20Tramway%20Company)
  
